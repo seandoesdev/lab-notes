@@ -1,0 +1,4 @@
+# 강의 자료
+*.pdf
+*.zip
+./Anaconda3_envs/*
